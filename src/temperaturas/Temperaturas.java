@@ -10,7 +10,7 @@ public class Temperaturas {
     //Definir el numero de semanas que se tomaran en cuenta
     int NumeroSemanas = 3;
     
-    //Matriz 3D: [ciudad][día][semana]
+    //Matriz 3D: [ciudad][DíasSemana][NúmeroSemanas]
     double [][][] temperaturas = new double[ciudades.length][DiasSemana.length][NumeroSemanas];
     
     //Asignar valores
